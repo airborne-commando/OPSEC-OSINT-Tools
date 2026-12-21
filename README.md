@@ -975,6 +975,7 @@ Social media collection of public data (if applicable), such as snapchat, facebo
 | [Google dorks](https://www.google.com/advanced_search) ||
 | [Results about you (google index)](https://myactivity.google.com/results-about-you) | Check what google emails you; actually visit the website and see about doing an opt-out there. |
 | [Opt Out list](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List) ||
+| [f*ck_data_brokers](https://databrokers.dev/) | Local open-source CLI and MCP tool to draft, send, track, and follow up on broker removal requests; it does not scan brokers or independently verify deletion. |
 | [inteltechniques opt out workbook](https://inteltechniques.com/workbook.html) ||
 | [people search tools](#people-search-tools-in-the-states)||
 | [osintframework](https://osintframework.com/) ||
